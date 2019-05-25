@@ -15,8 +15,6 @@ need install zip(php7.2-zip) and unzip(php7.2-unzip) first
 need install mbstring(php7.2-mbstring) and dom(php7.2-dom) first
 ## setup Apache
 /etc/apache2/site_available/000-default.conf, edit DocumentRoot
-## ?
-npm install
 /etc/apache2/apache2.conf, add <Directory>
 ## set directory access permit
 storage
@@ -27,3 +25,5 @@ sudo dpkg -i *.deb
 sudo apt update
 sudo apt install mysql-server
 set root password
+## ?
+npm install
