@@ -27,3 +27,6 @@ sudo apt install mysql-server
 set root password
 ## ?
 npm install
+## enable mod_rewrite on apache
+sudo a2enmod rewrite
+sudo service apache2 restart
